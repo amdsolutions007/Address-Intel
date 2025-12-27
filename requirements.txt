@@ -1,0 +1,11 @@
+# No external dependencies required
+# Python 3.8+ standard library only
+
+# Future dependencies (planned for v0.2.0+):
+# requests>=2.31.0          # For Google Maps API integration
+# pandas>=2.0.0             # For CSV import/export
+# geopy>=2.3.0              # For geocoding
+# fastapi>=0.100.0          # For REST API (v1.0.0)
+# uvicorn>=0.23.0           # For API server (v1.0.0)
+# sqlalchemy>=2.0.0         # For database (v1.0.0)
+# psycopg2-binary>=2.9.0    # For PostgreSQL (v1.0.0)

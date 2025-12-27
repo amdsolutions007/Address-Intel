@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2025-12-27",
+    "state": "Lagos",
+    "total_lgas": 20,
+    "total_areas": 85,
+    "description": "Lagos State Local Government Areas and Major Areas"
+  },
+  "lgas": [
+    {
+      "name": "Ikeja",
+      "type": "LGA",
+      "major_areas": ["Allen", "Computer Village", "Ogba", "Omole Phase 1", "Omole Phase 2", "GRA Ikeja", "Maryland", "Alausa", "Oregun", "Opebi"],
+      "keywords": ["ikeja", "allen", "computer village", "ogba", "omole", "maryland", "alausa", "oregun", "opebi"],
+      "postal_code": "100001"
+    },
+    {
+      "name": "Lekki",
+      "type": "Area",
+      "parent_lga": "Eti-Osa",
+      "major_areas": ["Lekki Phase 1", "Lekki Phase 2", "Chevron", "VGC", "Ajah", "Sangotedo", "Ikota", "Jakande"],
+      "keywords": ["lekki", "phase 1", "phase 2", "chevron", "vgc", "victoria garden city", "ajah", "sangotedo", "ikota", "jakande"],
+      "postal_code": "105102"
+    },
+    {
+      "name": "Victoria Island",
+      "type": "Area",
+      "parent_lga": "Eti-Osa",
+      "major_areas": ["VI", "Bar Beach", "Oniru", "Ahmadu Bello Way", "Adeola Odeku", "Akin Adesola"],
+      "keywords": ["victoria island", "vi", "bar beach", "oniru", "ahmadu bello", "adeola odeku", "akin adesola"],
+      "postal_code": "101241"
+    },
+    {
+      "name": "Ikoyi",
+      "type": "Area",
+      "parent_lga": "Lagos Island",
+      "major_areas": ["Banana Island", "Parkview", "Old Ikoyi", "Dolphin Estate", "Osborne"],
+      "keywords": ["ikoyi", "banana island", "parkview", "dolphin estate", "osborne"],
+      "postal_code": "101233"
+    },
+    {
+      "name": "Yaba",
+      "type": "Area",
+      "parent_lga": "Lagos Mainland",
+      "major_areas": ["Sabo", "Akoka", "Unilag", "Herbert Macaulay", "Tejuosho"],
+      "keywords": ["yaba", "sabo", "akoka", "unilag", "herbert macaulay", "tejuosho"],
+      "postal_code": "101245"
+    },
+    {
+      "name": "Surulere",
+      "type": "LGA",
+      "major_areas": ["Adeniran Ogunsanya", "Shitta", "Ojuelegba", "Bode Thomas", "Stadium", "Iponri"],
+      "keywords": ["surulere", "adeniran ogunsanya", "shitta", "ojuelegba", "bode thomas", "stadium", "iponri"],
+      "postal_code": "101283"
+    },
+    {
+      "name": "Ikorodu",
+      "type": "LGA",
+      "major_areas": ["Ikorodu Town", "Igbogbo", "Agric", "Ijede", "Imota"],
+      "keywords": ["ikorodu", "igbogbo", "agric", "ijede", "imota"],
+      "postal_code": "104101"
+    },
+    {
+      "name": "Lagos Island",
+      "type": "LGA",
+      "major_areas": ["Marina", "Broad Street", "CMS", "Idumota", "Balogun", "Tinubu Square"],
+      "keywords": ["lagos island", "marina", "broad street", "cms", "idumota", "balogun", "tinubu"],
+      "postal_code": "101001"
+    },
+    {
+      "name": "Festac",
+      "type": "Area",
+      "parent_lga": "Amuwo-Odofin",
+      "major_areas": ["Festac Town", "FESTAC 1st Avenue", "FESTAC 2nd Avenue", "Amuwo Odofin"],
+      "keywords": ["festac", "festac town", "amuwo odofin", "amuwo", "mile 2"],
+      "postal_code": "102102"
+    },
+    {
+      "name": "Isolo",
+      "type": "Area",
+      "parent_lga": "Oshodi-Isolo",
+      "major_areas": ["Ago Palace Way", "Ejigbo", "Okota", "Mafoluku"],
+      "keywords": ["isolo", "ago palace", "ejigbo", "okota", "mafoluku"],
+      "postal_code": "102214"
+    },
+    {
+      "name": "Alimosho",
+      "type": "LGA",
+      "major_areas": ["Egbeda", "Idimu", "Ikotun", "Akowonjo", "Abule Egba", "Iyana Ipaja"],
+      "keywords": ["alimosho", "egbeda", "idimu", "ikotun", "akowonjo", "abule egba", "iyana ipaja"],
+      "postal_code": "100001"
+    },
+    {
+      "name": "Badagry",
+      "type": "LGA",
+      "major_areas": ["Badagry Town", "Ajara", "Topo", "Ibereko"],
+      "keywords": ["badagry", "ajara", "topo", "ibereko"],
+      "postal_code": "103101"
+    },
+    {
+      "name": "Epe",
+      "type": "LGA",
+      "major_areas": ["Epe Town", "Ejinrin", "Orimedu"],
+      "keywords": ["epe", "ejinrin", "orimedu"],
+      "postal_code": "106101"
+    },
+    {
+      "name": "Agege",
+      "type": "LGA",
+      "major_areas": ["Agege", "Dopemu", "Orile Agege", "Mangoro"],
+      "keywords": ["agege", "dopemu", "orile agege", "mangoro"],
+      "postal_code": "100001"
+    },
+    {
+      "name": "Apapa",
+      "type": "LGA",
+      "major_areas": ["Apapa", "Ajegunle", "Kirikiri", "Liverpool"],
+      "keywords": ["apapa", "ajegunle", "kirikiri", "liverpool"],
+      "postal_code": "102273"
+    },
+    {
+      "name": "Gbagada",
+      "type": "Area",
+      "parent_lga": "Kosofe",
+      "major_areas": ["Gbagada Phase 1", "Gbagada Phase 2", "Soluyi", "Oworonshoki"],
+      "keywords": ["gbagada", "phase 1", "phase 2", "soluyi", "oworonshoki"],
+      "postal_code": "105102"
+    },
+    {
+      "name": "Anthony",
+      "type": "Area",
+      "parent_lga": "Kosofe",
+      "major_areas": ["Anthony Village", "Oshodi", "Murtala Mohammed Airport"],
+      "keywords": ["anthony", "oshodi", "murtala mohammed", "airport", "mafoluku"],
+      "postal_code": "100001"
+    },
+    {
+      "name": "Magodo",
+      "type": "Area",
+      "parent_lga": "Kosofe",
+      "major_areas": ["Magodo Phase 1", "Magodo Phase 2", "Shangisha", "CMD Road"],
+      "keywords": ["magodo", "phase 1", "phase 2", "shangisha", "cmd road"],
+      "postal_code": "105102"
+    },
+    {
+      "name": "Ojodu",
+      "type": "Area",
+      "parent_lga": "Ikeja",
+      "major_areas": ["Ojodu Berger", "Bemil", "Grammar School"],
+      "keywords": ["ojodu", "berger", "bemil", "grammar school"],
+      "postal_code": "100001"
+    },
+    {
+      "name": "Ajao Estate",
+      "type": "Area",
+      "parent_lga": "Oshodi-Isolo",
+      "major_areas": ["Ajao Estate", "Isolo Road", "International Airport Road"],
+      "keywords": ["ajao estate", "ajao", "isolo road", "international airport"],
+      "postal_code": "102214"
+    }
+  ],
+  "common_landmarks": {
+    "shopping": ["Shoprite", "Spar", "The Palms", "Ikeja City Mall", "Circle Mall", "Jara Mall", "Lekki Mall"],
+    "transportation": ["Airport", "Bus Stop", "Motor Park", "Under Bridge", "Roundabout", "Flyover"],
+    "religious": ["Church", "Mosque", "Cathedral", "Winners Chapel", "MFM", "RCCG"],
+    "institutions": ["University", "School", "Hospital", "Clinic", "Police Station", "Bank"],
+    "business": ["Bank", "Filling Station", "Hotel", "Restaurant", "Market", "Plaza"]
+  },
+  "street_suffixes": ["Street", "Road", "Avenue", "Crescent", "Close", "Drive", "Way", "Lane", "Estate", "Phase"]
+}
